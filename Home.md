@@ -32,3 +32,5 @@
 - SEO оптимизация клуба, залов
 - [Клиентское мобильное приложение](app)
 - [Договора](agreements)
+
+Новости о нашей системе вы можете отслеживать в нашем [телеграм-канале](https://t.me/instasport_crm) или на [Facebook](http://facebook.com/instasport.admin) / [Instagram](https://www.instagram.com/instasport.co/)
