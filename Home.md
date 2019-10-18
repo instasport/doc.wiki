@@ -25,6 +25,4 @@
 - Репост тренировок в Facebook 
 - SEO оптимизация клуба, залов
 - [Клиентское мобильное приложение](app)
-- [Политика конфиденциальности](https://instasport.co/confidential/)
-- [Публичный договор с клиентами Instasport](https://instasport.co/offer/)
-- [Пример публичного договора с клиентами клубов](https://instasport.co/club/test/client/offer/)
+- [Договора](agreements)
