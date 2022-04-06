@@ -119,34 +119,36 @@ SMS-Fly - https://sms-fly.ua/
 
 
 
-`{% if  card_old.amount != card.amount %}
-<strong>Кол-во тренировок</strong> 
-было {{card_old.amount}}, стало {{card.amount}}
+```
+{% if  card_old.amount != card.amount %}
+  <strong>Кол-во тренировок</strong> 
+  было {{card_old.amount}}, стало {{card.amount}}
 {% endif %}
 {% if  card_old.pauses != card.pauses %}
-<strong>Кол-во заморозок</strong> 
-было {{card_old.pauses}}, стало {{card.pauses}}
+  <strong>Кол-во заморозок</strong> 
+  было {{card_old.pauses}}, стало {{card.pauses}}
 {% endif %}
 {% if  card_old.transfer != card.transfer %}
-<strong>Сколько раз можно отменять запись</strong> 
-было {{card_old.transfer}}, стало {{card.transfer}}
+  <strong>Сколько раз можно отменять запись</strong> 
+  было {{card_old.transfer}}, стало {{card.transfer}}
 {% endif %}
 {% if  card_old.due_date != card.due_date %}
-<strong>Дата окончания</strong> 
-было {{card_old.due_date}}, стало {{card.due_date}}
+  <strong>Дата окончания</strong> 
+  было {{card_old.due_date}}, стало {{card.due_date}}
 {% endif %}
 {% if  card_old.guest_visit_amount != card.guest_visit_amount %}
-<strong>Количество гостевых визитов</strong> 
-было {{card_old.guest_visit_amount}}, стало {{card.guest_visit_amount}}
+  <strong>Количество гостевых визитов</strong> 
+  было {{card_old.guest_visit_amount}}, стало {{card.guest_visit_amount}}
 {% endif %}
-{% if  card_old.family_card != card.family_card %}
-<strong>Семейный абонемент</strong> 
-{% if card.family_card %}
-не был семейным, стал семейным
-{% else %}
-был семейный, стал несемейный
-{% endif %}
+{% if card_old.family_card != card.family_card %}
+  <strong>Семейный абонемент</strong> 
+  {% if card.family_card %}
+    не был семейным, стал семейным
+  {% else %}
+    был семейный, стал несемейный
+  {% endif %}
 {% endif %} - условия для оповещения по изменению в абонементе`
+```
 
 ### HTML разметка оповещений
 
