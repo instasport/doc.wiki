@@ -95,6 +95,8 @@ SMS-Fly - https://sms-fly.ua/
 
 `{{event.title}} - название тренировки`
 
+`{{visit.price}} - цена тренировки`
+
 `{{card.template}} - название абонемента`
 
 `{{card.price}} - цена абонемента` 
