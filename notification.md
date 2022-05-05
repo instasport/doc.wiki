@@ -170,7 +170,15 @@ SMS-Fly - https://sms-fly.ua/
 
 `{{settings_url}} - ссылка на настройки личного кабинета`
 
+`{{zone.hall.name}} - название зала`
 
+`{{zone.title}} - название зоны`
+
+```
+{% for mark in marks %}
+{{mark.portal_criterion.title}}: {{mark.mark}}, {{mark.comment}}
+{% endfor %} - условия для оповещения по по оценке тренировки или зоны`
+```
 
 ```
 {% if  card_old.amount != card.amount %}
